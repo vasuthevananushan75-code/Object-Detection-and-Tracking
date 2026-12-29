@@ -1,37 +1,67 @@
-# Object Detection and Tracking
+﻿# Object Detection and Tracking System
+
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![OpenCV](https://img.shields.io/badge/OpenCV-Computer_Vision-green)
+![YOLO](https://img.shields.io/badge/YOLO11n-Detection-red)
+![ByteTrack](https://img.shields.io/badge/ByteTrack-Tracking-orange)
 
 ## Project Overview
-A real-time Object Detection and Tracking system developed using Python, OpenCV, YOLO11n and ByteTrack.
+A real-time Object Detection and Tracking System developed using Python, OpenCV, YOLO11n and ByteTrack.
 
 ## Features
 - Real-time Webcam Detection
-- Video File Detection
-- YOLO Object Detection
+- Video File Processing
+- YOLO11n Object Detection
 - ByteTrack Object Tracking
-- Bounding Boxes
-- Object Labels and Tracking IDs
+- Bounding Box Visualization
+- Object Labels and Confidence Scores
+- Unique Tracking IDs
 - FPS Display
 - Object Counting
 - Processed Video Recording
 
-## Technologies
+## Technologies Used
 - Python
 - OpenCV
 - YOLO11n
 - ByteTrack
 - NumPy
 
-## Installation
+## Project Screenshot
+![Object Detection](screenshots/object_detection.png)
 
+## System Architecture
+`mermaid
+flowchart TD
+ A[Video Input] --> B[OpenCV]
+ B --> C[Frame Processing]
+ C --> D[YOLO11n Detection]
+ D --> E[ByteTrack Tracking]
+ E --> F[Tracking IDs]
+ F --> G[Display Results]
+ G --> H[Save Output Video]
+`",
+",
+
+`powershell
+git clone https://github.com/vasuthevananushan75-code/Object-Detection-and-Tracking.git
+cd Object-Detection-and-Tracking
+python -m venv venv
+.\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-
-## Run Project
-
 python main.py
+`",
+",
+
+- GPU Acceleration
+- DeepSORT Integration
+- Advanced Object Analytics
+- Graphical User Interface
 
 ## Author
 Anushan
 
-## Project Screenshot
+GitHub: https://github.com/vasuthevananushan75-code
 
-![Object Detection](screenshots/object_detection.png)
+---
+⭐ Thank you for visiting my project!
