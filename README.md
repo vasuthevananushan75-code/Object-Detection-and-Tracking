@@ -31,3 +31,7 @@ python main.py
 
 ## Author
 Anushan
+
+## Project Screenshot
+
+![Object Detection](screenshots/object_detection.png)
